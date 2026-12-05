@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hy, I'm Viplobe
+# Hy
 
 **Data Science & Artificial Intelligence | IIM Sambalpur**  
 Turning data into defense !
