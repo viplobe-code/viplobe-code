@@ -2,11 +2,7 @@
 
 # Hy
 
-**Data Science & Artificial Intelligence | IIM Sambalpur**  
-Turning data into defense !
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biplab-kumar-bhoi)
-[![Email](https://img.shields.io/badge/Email-grey?style=for-the-badge&logo=gmail&logoColor=white)](biplabkumarbhoi.code@gmail.com)
+**Data Science & Artificial Intelligence **
 
 </div>
 
@@ -20,16 +16,14 @@ I'm fascinated by the overlap between the two fields using data, statistics, and
 I believe the future of security belongs to people who can turn massive volumes of noise into a clear signal and that's the skill I'm building.
 
 ## Currently
-- Second-year BS DSAI student at IIM Sambalpur
+
 - Learning blue team fundamentals & detection engineering
 - Writing about what I built, and learnt
 
 ## Get in touch
 
 I'm open to internships, collaborations, and conversations with people interested in this field [cyber-security] .  
-Reach me at **[biplabkumarbhoi.code@gmail.com]** or connect on [LinkedIn](https://linkedin.com/in/biplab-kumar-bhoi).
 
----
 <div align="center">
 If you found something useful here, feel free to star a repo!
 </div>
